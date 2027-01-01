@@ -1790,7 +1790,7 @@ function figPr(R,s){const p=R.lp[s.p],j=lpPos(R,s),L=!!R.lerendeStuurt,lps=subLp
   ${sideNav(prev,next)}</article>`};}
 function figLib(){return {body:`<article class="panel pv-lib" id="panel"><div class="pn-top"><h1 class="pn-h1" id="lf-h" tabindex="-1">${cap1(telw(OPORD.length))} ontwerpprincipes</h1>
   <p class="lsub">Bouwstenen om een aanpak zorgvuldig uit te voeren. De rollen delen ze.</p></div>
-  <div class="reg">${GROUPS.map((g,gi)=>`<section style="--gc:${CLTXT(gi)}"><h2>${esc(G[gi])}</h2>${g.map(o=>`<a class="rg" href="#/lv/op/${o}" data-po="${o}" data-k="l-${o}"><b>${esc(OPS[o].n)}</b><em>${esc(OPS[o].functie)}</em></a>`).join('')}</section>`).join('')}</div></article>`};}
+  <div class="reg">${GROUPS.map((g,gi)=>`<section style="--gc:${CLTXT(gi)}"><h2>${esc(G[gi])}</h2>${g.map(o=>`<a class="rg" href="#/lv/op/${o}" data-po="${o}" data-k="l-${o}"><span class="dmk" aria-hidden="true"></span><b>${esc(OPS[o].n)}</b><em>${esc(OPS[o].functie)}</em></a>`).join('')}</section>`).join('')}</div></article>`};}
 function figOpd(o){const i=OPORD.indexOf(o),pv=OPORD[i-1],nx=OPORD[i+1];
   return {body:`<article class="panel pv-opd" id="panel"><div class="pn-one">${opBlock(o,null,{})}</div>${sideNav(pv?['#/lv/op/'+pv,'‹ '+OPS[pv].n]:null,nx?['#/lv/op/'+nx,OPS[nx].n+' ›']:null)}</article>`};}
 function figFund(s){if(!s.fund)return {body:`<article class="panel pv-fund" id="panel"><div class="pn-top"><h1 class="pn-h1" id="lf-h" tabindex="-1">Het fundament</h1>
